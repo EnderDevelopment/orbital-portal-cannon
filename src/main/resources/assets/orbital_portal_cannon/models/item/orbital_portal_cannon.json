@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "orbital_portal_cannon:item/orbital_portal_cannon"
+  }
+}

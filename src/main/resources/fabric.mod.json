@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "orbital_portal_cannon",
+  "version": "1.0.0",
+  "name": "Orbital Portal Cannon",
+  "description": "A special fishing rod with one durability that opens a nether portal 20 blocks above you and rains 50 primed TNT blocks outward.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.orbitalportalcannon.OrbitalPortalCannonMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
